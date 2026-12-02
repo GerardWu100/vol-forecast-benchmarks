@@ -28,6 +28,8 @@ pairwise Diebold-Mariano significance tests also computed. See
 
 - Python 3.13
 - `uv`
+- On macOS, XGBoost needs the OpenMP runtime. Install it with
+  `brew install libomp` before running the models or tests.
 - ClickHouse, only if you need to refresh the raw data cache. The default
   offline run does not need it. Connection settings are read from `.env`:
   `CLICKHOUSE_HOST`, `CLICKHOUSE_PORT`, `CLICKHOUSE_USER`,
